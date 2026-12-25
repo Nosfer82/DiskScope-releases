@@ -1,25 +1,35 @@
 # DiskScope
 
-See what fills your disk, find what you can safely delete, and get the space back. DiskScope is a small, fast disk analyser for Windows, made as a modern replacement for WinDirStat: one file, no installation, no administrator rights, in Greek and English.
+See what fills your disk, find what you can safely delete, and get the space back. DiskScope is a small, fast disk analyser for Windows, made as a modern replacement for WinDirStat: one small file, installed or portable, no administrator rights, in Greek and English.
 
 *Δες τι γεμίζει τον δίσκο σου και ελευθέρωσε χώρο με ασφάλεια. Ένα μικρό αρχείο, χωρίς εγκατάσταση, στα ελληνικά και στα αγγλικά.*
 
 ![DiskScope showing a folder, its file types and the map](pictures/dark.png)
 
-## Download
+## Install
 
-From [Releases](https://github.com/Nosfer82/DiskScope-releases/releases/latest):
+You need Windows 10 or 11 (64-bit).
 
-- `DiskScope-0.2.2.zip`: unpack it anywhere and run `diskscope.exe`.
+1. Download **DiskScope-Setup.exe** from [Releases](../../releases/latest).
+2. Open it and press **Install**. It needs no administrator rights and makes a shortcut on the desktop and in the Start menu.
+3. Windows may say "Windows protected your PC", because the program is not signed. Press **More info**, then **Run anyway**.
 
-For Windows 10 and 11, 64-bit. The program is not signed with a paid certificate, so Windows may show "Windows protected your PC" the first time. Choose **More info**, then **Run anyway**. The download page lists SHA-256 sums, so you can check your file.
+![The installer](pictures/installer.png)
+
+**Without installing:** download `DiskScope-0.3.2-portable.zip`, unpack all of it, for example on a USB stick, and open `diskscope.exe`. Its settings stay in the same folder.
+
+**First start:** choose a drive on the left. Nothing is ever deleted without asking.
+
+**Update:** close DiskScope and open the newer `DiskScope-Setup.exe`; your settings stay. **Remove:** Windows Settings > Apps > DiskScope.
+
+*Εγκατάσταση: κατέβασε το DiskScope-Setup.exe από τα [Releases](../../releases/latest), άνοιξέ το και πάτησε «Εγκατάσταση». Αν τα Windows δείξουν προειδοποίηση, πάτησε «Περισσότερες πληροφορίες» και «Εκτέλεση ούτως ή άλλως». Μετά διάλεξε δίσκο αριστερά· τίποτα δεν σβήνεται χωρίς ερώτηση.*
 
 ## What it can do
 
 ### See where the space went
 - **Fast scan** of a whole drive or one folder with all processor cores, with live progress and a Stop button. What was found so far stays on screen when you stop.
 - **Folder list** sorted by size, with bars for each folder's share, size on disk, real size, number of files and last change. Click a column to sort.
-- **Map (treemap)** of every file as a coloured tile: the bigger the tile, the bigger the file. Click to select, double-click to go inside, Backspace to come out. The list follows the map.
+- **Map (treemap)** of every file as a coloured tile: the bigger the tile, the bigger the file. Click to select, double-click to go inside, Backspace to come out. The list follows the map. On a whole drive a bar above the map shows how much of it is empty.
 - **Two looks for the map:** classic cushions like WinDirStat, or frames with folder names. Colours by extension or by kind of file.
 - **File types list** with colour, Windows' own description, size and count. Click a type to outline all its files in the map.
 - **Size or space on disk:** switch between the real length and what the file really takes, also for compressed files.
@@ -71,6 +81,12 @@ Dark, light or as Windows; tinted, clear or solid glass; roomy or compact rows; 
 | Backspace | one level up |
 | Delete | delete, after asking |
 
+## AI agents
+
+`diskscope.exe --mcp` is an MCP server: agents such as Claude can use the program through it, with nothing else to install. In an agent's settings: `{"mcpServers": {"diskscope": {"command": "C:\\path\\diskscope.exe", "args": ["--mcp"]}}}`.
+
+They can look at drives, folders, big files, types, junk and duplicates, and search. Deleting goes to the Recycle Bin only, never touches Windows' own places, and first answers with what would go; it is done when the agent calls again with `confirm`, so have your agent ask you first.
+
 ## Command line
 
 ```
@@ -83,9 +99,16 @@ diskscope.exe --report C:\       print the totals and exit
 - Folders that Windows does not let you read are skipped and counted behind a warning sign.
 - A file with several names (hard links) is counted once for each name, as Explorer does.
 
-## Licence
+## Licence and legal
 
-DiskScope is free to use; the source code is not published. See [LICENSE](LICENSE), and [Licenses.txt](Licenses.txt) for the open-source parts inside it.
+Copyright (c) 2026 Nosfer82. DiskScope is free to use, privately and at work; the source code is not published. The terms are in [LICENSE](LICENSE), the licences of the open-source parts inside it in [Licenses.txt](Licenses.txt).
+
+- **No warranty.** As far as the law allows, DiskScope is provided "as is", and its author is not liable for damage or lost data that comes from using it. Rights that the law gives you as a consumer stay as they are.
+- **Your files are your decision.** Suggestions for junk and duplicates can be wrong. Look at what is listed before you delete, and keep a backup of what matters.
+- **Privacy.** DiskScope sends nothing over the internet, has no account and counts no users. Settings and the list of deletions stay on your PC.
+- **Names and trademarks.** Windows is a trademark of Microsoft; WinDirStat, OneDrive, Claude and other names belong to their owners. They are named only to say what DiskScope works with or can be used instead of. DiskScope is not made by, connected with or approved by any of them.
+
+*Το DiskScope είναι δωρεάν και παρέχεται «ως έχει», χωρίς εγγύηση, στο μέτρο που το επιτρέπει ο νόμος. Έλεγξε τι θα σβήσεις και κράτα αντίγραφα. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους· δεν υπάρχει σχέση ή έγκριση από αυτούς. Δεν στέλνει τίποτα στο διαδίκτυο.*
 
 ---
 
@@ -128,6 +151,10 @@ DiskScope is free to use; the source code is not published. See [LICENSE](LICENS
 - Τα αρχεία OneDrive «μόνο στο cloud» δεν ανοίγονται ποτέ, άρα δεν κατεβαίνουν.
 - Οι σύνδεσμοι (junctions/symlinks) δεν ακολουθούνται ποτέ.
 - Κάθε διαγραφή καταγράφεται στο `diskscope-deletions.log`.
+
+## Βοηθοί AI
+
+Το `diskscope.exe --mcp` είναι διακομιστής MCP: βοηθοί όπως το Claude βλέπουν δίσκους, φακέλους, μεγάλα αρχεία, περιττά και διπλά. Η διαγραφή πάει μόνο στον Κάδο, αφού πρώτα δείξουν τι θα φύγει.
 
 ## Χρήση
 
