@@ -20,7 +20,7 @@ You need Windows 10 or 11 (64-bit).
 
 **First start:** choose a drive on the left. Nothing is ever deleted without asking.
 
-**Update:** close DiskScope and open the newer `DiskScope-Setup.exe`; your settings stay. **Remove:** Windows Settings > Apps > DiskScope.
+**Update:** DiskScope tells you when a new version is out and installs it when you press Update; your settings stay. A portable copy opens this page instead. **Remove:** Windows Settings > Apps > DiskScope.
 
 *Εγκατάσταση: κατέβασε το DiskScope-Setup.exe από τα [Releases](../../releases/latest), άνοιξέ το και πάτησε «Εγκατάσταση». Αν τα Windows δείξουν προειδοποίηση, πάτησε «Περισσότερες πληροφορίες» και «Εκτέλεση ούτως ή άλλως». Μετά διάλεξε δίσκο αριστερά· τίποτα δεν σβήνεται χωρίς ερώτηση.*
 
@@ -105,7 +105,7 @@ Copyright (c) 2026 Nosfer82. DiskScope is free to use, privately and at work; th
 
 - **No warranty.** As far as the law allows, DiskScope is provided "as is", and its author is not liable for damage or lost data that comes from using it. Rights that the law gives you as a consumer stay as they are.
 - **Your files are your decision.** Suggestions for junk and duplicates can be wrong. Look at what is listed before you delete, and keep a backup of what matters.
-- **Privacy.** DiskScope sends nothing over the internet, has no account and counts no users. Settings and the list of deletions stay on your PC.
+- **Privacy.** DiskScope has no account and counts no users, and nothing about you or your files leaves the PC. Once a day it asks GitHub whether there is a new version, which Settings can turn off. Settings and the list of deletions stay on your PC.
 - **Names and trademarks.** Windows is a trademark of Microsoft; WinDirStat, OneDrive, Claude and other names belong to their owners. They are named only to say what DiskScope works with or can be used instead of. DiskScope is not made by, connected with or approved by any of them.
 
 *Το DiskScope είναι δωρεάν και παρέχεται «ως έχει», χωρίς εγγύηση, στο μέτρο που το επιτρέπει ο νόμος. Έλεγξε τι θα σβήσεις και κράτα αντίγραφα. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους· δεν υπάρχει σχέση ή έγκριση από αυτούς. Δεν στέλνει τίποτα στο διαδίκτυο.*
