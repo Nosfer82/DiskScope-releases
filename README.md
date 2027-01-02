@@ -16,7 +16,7 @@ You need Windows 10 or 11 (64-bit).
 
 ![The installer](pictures/installer.png)
 
-**Without installing:** download `DiskScope-0.3.2-portable.zip`, unpack all of it, for example on a USB stick, and open `diskscope.exe`. Its settings stay in the same folder.
+**Without installing:** download `DiskScope-0.4.0-portable.zip`, unpack all of it, for example on a USB stick, and open `diskscope.exe`. Its settings stay in the same folder.
 
 **First start:** choose a drive on the left. Nothing is ever deleted without asking.
 
@@ -108,7 +108,7 @@ Copyright (c) 2026 Nosfer82. DiskScope is free to use, privately and at work; th
 - **Privacy.** DiskScope has no account and counts no users, and nothing about you or your files leaves the PC. Once a day it asks GitHub whether there is a new version, which Settings can turn off. Settings and the list of deletions stay on your PC.
 - **Names and trademarks.** Windows is a trademark of Microsoft; WinDirStat, OneDrive, Claude and other names belong to their owners. They are named only to say what DiskScope works with or can be used instead of. DiskScope is not made by, connected with or approved by any of them.
 
-*Το DiskScope είναι δωρεάν και παρέχεται «ως έχει», χωρίς εγγύηση, στο μέτρο που το επιτρέπει ο νόμος. Έλεγξε τι θα σβήσεις και κράτα αντίγραφα. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους· δεν υπάρχει σχέση ή έγκριση από αυτούς. Δεν στέλνει τίποτα στο διαδίκτυο.*
+*Το DiskScope είναι δωρεάν και παρέχεται «ως έχει», χωρίς εγγύηση, στο μέτρο που το επιτρέπει ο νόμος. Έλεγξε τι θα σβήσεις και κράτα αντίγραφα. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους· δεν υπάρχει σχέση ή έγκριση από αυτούς. Μία φορά τη μέρα ελέγχει στο GitHub αν υπάρχει νεότερη έκδοση (μπορεί να απενεργοποιηθεί από τις Ρυθμίσεις)· τίποτα προσωπικό δεν φεύγει από τον υπολογιστή.*
 
 ---
 
