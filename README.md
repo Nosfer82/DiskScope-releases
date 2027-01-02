@@ -16,7 +16,7 @@ You need Windows 10 or 11 (64-bit).
 
 ![The installer](pictures/installer.png)
 
-**Without installing:** download `DiskScope-0.4.0-portable.zip`, unpack all of it, for example on a USB stick, and open `diskscope.exe`. Its settings stay in the same folder.
+**Without installing:** download `DiskScope-0.4.1-portable.zip`, unpack all of it, for example on a USB stick, and open `diskscope.exe`. Its settings stay in the same folder.
 
 **First start:** choose a drive on the left. Nothing is ever deleted without asking.
 
